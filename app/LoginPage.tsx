@@ -172,9 +172,9 @@ const LoginPage: React.FC = () => {
     setMode(newMode);
   };
 
-  const handleSubmit = () => {
-    router.replace("/(tabs)");
-  };
+const handleSubmit = () => {
+  router.replace("/(onboarding)/ProfileSetup");
+};
 
   const handleAppleAuth = () => {
     console.log("Apple auth");
